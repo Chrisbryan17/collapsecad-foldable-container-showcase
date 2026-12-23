@@ -1,0 +1,64 @@
+{
+  "portfolio_ids": [
+    "P-079"
+  ],
+  "source_commit": "35b786a48c386efe8d0a42fbb12dc42fbe45ca9a",
+  "source_project": "CollapseCAD",
+  "files": [
+    {
+      "path": "collapsecad/parameters.py",
+      "source_path": "src/collapsecad/parameters.py",
+      "git_blob_sha": "589757a33afc88e11bc6c5753879b7096a483587",
+      "sha256": "ff42137c559f954709be987a3dce081394815b39b42e2661a2f6c18c0ce2b74b",
+      "modifications": "none"
+    },
+    {
+      "path": "collapsecad/kinematics.py",
+      "source_path": "src/collapsecad/kinematics.py",
+      "git_blob_sha": "12b46734df368e0d6543cff4b4f4e0efadb77fba",
+      "sha256": "a19de2a5db332a65cc9614a8947335f3858e7d41f22a68ce2ee64d24eb54c452",
+      "modifications": "none"
+    },
+    {
+      "path": "collapsecad/errors.py",
+      "source_path": "src/collapsecad/errors.py",
+      "git_blob_sha": "2cc31b28755f8b41c1de6d1d7ac3be20a403648c",
+      "sha256": "2042e4522036bde4542dff3444357899854db6408ca3bfd86fdce733c41fbe82",
+      "modifications": "none"
+    },
+    {
+      "path": "collapsecad/geometry.py",
+      "source_path": "src/collapsecad/geometry.py",
+      "git_blob_sha": "1bee6dd2184895cfaa2ba6f7b4493649dfb8bcac",
+      "modifications": "Correct malformed 15-element rotation_z matrix to the intended 16-element homogeneous rotation.",
+      "source_sha256": "27e0cfa8680d35717f2ee006791188cb275f60829df39d6e07359fe9c0a90735",
+      "release_sha256": "410b79587e3e117fa8aa89b30c6b0d5f808b67851d5f100b54516689de501b0e"
+    },
+    {
+      "path": "data/development_profile.json",
+      "source_path": "data/development_profile.json",
+      "git_blob_sha": "172a150ca3e2519fafd4d99451ee14d122830a5e",
+      "sha256": "f297833e934b6336da0edefb3c8219242743387a2dd43474d598dcbc231e29a1",
+      "modifications": "none"
+    },
+    {
+      "path": "collapsecad/__init__.py",
+      "source_path": "src/collapsecad/__init__.py",
+      "git_blob_sha": "2a43cc222d19ba0775b48ae6ae06f4714eb66f2d",
+      "sha256": "686d0679b38dc731de95dc80275bb8eda5ae7470e1d246fc84697554afef6f90",
+      "modifications": "none"
+    }
+  ],
+  "new_files": [
+    "demo.py",
+    "tests/test_kinematics_subset.py",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "PROVENANCE.json",
+    "VERIFICATION.md",
+    ".gitignore",
+    "RELEASE-PATCH.diff"
+  ],
+  "scope": "original geometric/kinematic subset; not structural or certification workflow"
+}

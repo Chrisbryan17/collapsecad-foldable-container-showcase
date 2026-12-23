@@ -1,0 +1,52 @@
+{
+  "profile_id": "development-public-nominal-r1",
+  "controlled_standard_revision": "",
+  "certification_release": false,
+  "material": {
+    "name": "structural-carbon-steel-screening",
+    "density_kg_m3": 7850.0,
+    "youngs_modulus_gpa": 200.0,
+    "poisson_ratio": 0.3,
+    "yield_strength_mpa": 355.0
+  },
+  "mechanism": {
+    "floor_depth_mm": 170.0,
+    "roof_depth_mm": 120.0,
+    "wall_cassette_thickness_mm": 42.0,
+    "end_carrier_thickness_mm": 70.0,
+    "operating_clearance_mm": 20.0,
+    "side_skin_thickness_mm": 2.0,
+    "roof_skin_thickness_mm": 2.0,
+    "floor_plate_equivalent_mm": 4.0,
+    "frame_equivalent_area_mm2": 1800.0,
+    "corner_lock_mass_kg_each": 18.0,
+    "safety_catch_mass_kg_each": 7.0,
+    "deployment_stage_fraction": 0.25
+  },
+  "variants": {
+    "20std": {
+      "display_name": "20 ft Standard",
+      "length_mm": 6058.0,
+      "width_mm": 2438.0,
+      "height_mm": 2591.0,
+      "max_gross_kg": 30480.0,
+      "side_leaf_count": 2
+    },
+    "40std": {
+      "display_name": "40 ft Standard",
+      "length_mm": 12192.0,
+      "width_mm": 2438.0,
+      "height_mm": 2591.0,
+      "max_gross_kg": 30480.0,
+      "side_leaf_count": 2
+    },
+    "40hc": {
+      "display_name": "40 ft High Cube",
+      "length_mm": 12192.0,
+      "width_mm": 2438.0,
+      "height_mm": 2896.0,
+      "max_gross_kg": 30480.0,
+      "side_leaf_count": 4
+    }
+  }
+}
